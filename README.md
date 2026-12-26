@@ -1,2 +1,2 @@
 # UserService
-Dao Operations for User such as create,edit,delete etc using Rest Apis
+CRUD Operations for User using Rest Apis
